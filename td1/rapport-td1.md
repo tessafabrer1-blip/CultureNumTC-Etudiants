@@ -14,21 +14,21 @@ Compléter avec mes propres mots la colonne de droite ; le premier exemple est f
 | Exemple | Ce que c'est | À quoi cela sert-il ? |
 | --- | --- | --- |
 | Windows / macOS | Système d'exploitation | Faire fonctionner l'appareil et lancer les applications. |
-| Firefox / Chrome | Navigateur | |
-| Google Search | Moteur de recherche | |
+| Firefox / Chrome | Navigateur | Porte d'entrée sur internet. |
+| Google Search | Moteur de recherche | Trouver rapidement des informations, des sites web, des images, des actualités ou réponses précises à partir de mots-clés ou de questions. |
 | GitHub Codespaces | Service donnant accès à une machine distante | Permet de créer, modifier et tester des fichiers de code. Leur publication sur GitHub ou via un port Web est une action distincte. |
-| frise-histoire-web.html | Fichier | |
-| Internet | Réseau de réseaux | |
-| Serveur Web | Logiciel qui répond aux demandes de pages | |
+| frise-histoire-web.html | Fichier | Document texte qui contient le code source d'une page web. |
+| Internet | Réseau de réseaux | Relier des milliards d'appareils et de réseaux locaux afin de faire circuler des données partout dans le monde. |
+| Serveur Web | Logiciel qui répond aux demandes de pages | Recevoir les demandes des navigateurs et à leur envoyer les pages, images ou fichiers d'un site web. |
 
 **Attention — public ou privé ?** Votre Codespace est personnel. Le dépôt de départ de BUT TC Toulon appartient à l’enseignant et est public. Une page rendue accessible par un **port Web public** ou un fichier publié sur un **dépôt GitHub public** peut être consulté par d’autres. **Nous n’utilisons pas les outils Git pour ces TD.** Ne publiez pas vos rapports ni de données personnelles.
 
 ## Exercice 2 — Retrouver et ouvrir un fichier
-- Poste local (ordinateur ou celui du voisin) : dossier où le fichier a été téléchargé :
-- Dans le navigateur, je vois :
-- Dans un éditeur de texte brut, je vois :
-- Dans Codespaces, je repère ces balises :
-- Le fichier a-t-il changé ? Ce qui explique la différence d'affichage :
+- Poste local (ordinateur ou celui du voisin) : dossier où le fichier a été téléchargé : 
+- Dans le navigateur, je vois : une page web avec une frise chronologique à la verticale. 
+- Dans un éditeur de texte brut, je vois : h1 et p1
+- Dans Codespaces, je repère ces balises : h2 et p
+- Le fichier a-t-il changé ? Ce qui explique la différence d'affichage : Oui, les balises sont différentes, ce qui explique la différence d'affichage. 
 
 ## Exercice 3 — Le terminal donne des instructions à l'OS
 - POSTE LOCAL : commande `pwd`, ce que j'obtiens :
